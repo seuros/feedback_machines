@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.7.1](https://github.com/seuros/feedback_machines/compare/feedback_machines/v0.7.0...feedback_machines/v0.7.1) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** require magnus 0.10 and matryona-machines 0.8 ([52c9f3a](https://github.com/seuros/feedback_machines/commit/52c9f3a4dc18473f3bd204b96bdcbd138a3420c7))
+
 ## [0.7.0](https://github.com/seuros/feedback_machines/compare/feedback_machines/v0.6.2...feedback_machines/v0.7.0) (2026-11-18)
 
 
